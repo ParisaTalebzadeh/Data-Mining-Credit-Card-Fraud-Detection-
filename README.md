@@ -3,10 +3,10 @@ Markdown
 
 A machine learning project focused on detecting fraudulent credit card transactions using **Random Forest** and **XGBoost** classifiers, combined with data balancing techniques (**SMOTE + Tomek Links**) to handle severe class imbalance.
 
-> **Course:** Data Mining (داده کاوی)  
-> **University:** Shahid Chamran University of Ahvaz (دانشگاه شهید چمران اهواز)  
-> **Instructor:** Dr. Samira Loimi (دکتر سمیرا لویمی)  
-> **Authors:** Armita Safikhani (آرمیتا صفی‌خانی), Parisa Talebzadeh (پریسا طالب‌زاده)
+> **Course:** Data Mining 
+> **University:** Shahid Chamran University of Ahvaz 
+> **Instructor:** Dr. Samira Loimi 
+> **Authors:** Armita Safikhani , Parisa Talebzadeh 
 
 ---
 
